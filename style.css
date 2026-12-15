@@ -1,0 +1,15 @@
+div {
+    display:flex;
+    gap: 20px;justify-content: center;
+    align-items: center;
+    
+
+}
+div img {
+    width: 15%;
+    transition: 0.3s ease;
+    
+}
+div:hover,img:hover {
+    transform: scale(1.5);
+}
